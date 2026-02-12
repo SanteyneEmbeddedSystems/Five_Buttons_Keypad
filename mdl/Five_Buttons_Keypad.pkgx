@@ -1,0 +1,158 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Top_Level_Package xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>Five_Buttons_Keypad</Name>
+  <Identifier>23fc646d-5e97-47a6-b29a-1e6b8fe1fddf</Identifier>
+  <Description>Gathers software elements allowing to manage a five buttons keypad shield.</Description>
+  <Packages />
+  <Types>
+    <Enumerated_Type>
+      <Name>E_Button_Id</Name>
+      <Identifier>98940016-68c4-4341-b32f-2c97ded95126</Identifier>
+      <Description>Allows to model a data representing the identity of a button of a 5 buttons keypad.</Description>
+      <Enumerals>
+        <Enumeral>
+          <Name>NO_BUTTON</Name>
+          <Identifier>e51e70a8-f4cd-4a9d-9337-c1cf3f91b42b</Identifier>
+          <Description />
+        </Enumeral>
+        <Enumeral>
+          <Name>SELECT_BUTTON</Name>
+          <Identifier>a77a062d-22cb-44ce-92cf-bc510b744c02</Identifier>
+          <Description />
+        </Enumeral>
+        <Enumeral>
+          <Name>UP_BUTTON</Name>
+          <Identifier>ee599dd6-a78a-44c8-a88d-ec73c10b99f8</Identifier>
+          <Description />
+        </Enumeral>
+        <Enumeral>
+          <Name>DOWN_BUTTON</Name>
+          <Identifier>b5b454b7-4dbd-4b38-a8d7-ffa0fac6a6d6</Identifier>
+          <Description />
+        </Enumeral>
+        <Enumeral>
+          <Name>LEFT_BUTTON</Name>
+          <Identifier>c97084d2-77ca-4bce-be58-919c2ad832f9</Identifier>
+          <Description />
+        </Enumeral>
+        <Enumeral>
+          <Name>RIGHT_BUTTON</Name>
+          <Identifier>e1ec05a9-db37-4811-80fa-158a30ec8657</Identifier>
+          <Description />
+        </Enumeral>
+      </Enumerals>
+    </Enumerated_Type>
+  </Types>
+  <Interfaces>
+    <Event_Interface>
+      <Name>Any_Button_Pressed</Name>
+      <Identifier>efb5464a-77f4-4c88-a9ab-e15d6ca354d7</Identifier>
+      <Description>This event is sent when any switch of a five buttons keypad is pressed.</Description>
+      <Parameters>
+        <Event_Parameter>
+          <Name>Pressed_Button</Name>
+          <Identifier>4569b43e-1873-4176-9846-72c018e4a3f4</Identifier>
+          <Description />
+          <Referenced_Type_Id>98940016-68c4-4341-b32f-2c97ded95126</Referenced_Type_Id>
+        </Event_Parameter>
+      </Parameters>
+    </Event_Interface>
+  </Interfaces>
+  <Component_Types>
+    <Component_Type>
+      <Name>Five_Buttons_Keypad_Sensor</Name>
+      <Identifier>94abb76c-c34d-417c-921d-da035f4253a3</Identifier>
+      <Description>The role of the Five_Buttons_Keypad_Sensor Component_Type is to transform the analogical signal of a keypad shield (with 5 buttons) into events representing the key pressing occurrences.
+Any button has to be released before an new x_Button_Pressed event can be sent.
+The event Any_Button_Pressed is sent after any other x_Button_Pressed.
+The Cyclic() operation shall be called at a period from 5 ms to 10 ms for an correct behavior.
+It can be used for the LCD Keypad Shield for Arduino (DFR0009).</Description>
+      <Configurations>
+        <Configuration_Parameter>
+          <Name>No_Button_Threshold</Name>
+          <Identifier>bcf027c8-1977-47ac-aaa5-cce3530d5dc6</Identifier>
+          <Description />
+          <Referenced_Type_Id>cee64fb2-4c18-4727-aeba-94f2cb1de1cf</Referenced_Type_Id>
+        </Configuration_Parameter>
+        <Configuration_Parameter>
+          <Name>Select_Button_Threshold</Name>
+          <Identifier>76ba99ff-de3b-4ce9-836c-150df7c1c945</Identifier>
+          <Description />
+          <Referenced_Type_Id>cee64fb2-4c18-4727-aeba-94f2cb1de1cf</Referenced_Type_Id>
+        </Configuration_Parameter>
+        <Configuration_Parameter>
+          <Name>Left_Button_Threshold</Name>
+          <Identifier>026e7819-e85f-4546-8c0b-cc06eaf1fbd5</Identifier>
+          <Description />
+          <Referenced_Type_Id>cee64fb2-4c18-4727-aeba-94f2cb1de1cf</Referenced_Type_Id>
+        </Configuration_Parameter>
+        <Configuration_Parameter>
+          <Name>Downt_Button_Threshold</Name>
+          <Identifier>3bf3f57d-0f27-46db-b8a2-d18f780c8d16</Identifier>
+          <Description />
+          <Referenced_Type_Id>cee64fb2-4c18-4727-aeba-94f2cb1de1cf</Referenced_Type_Id>
+        </Configuration_Parameter>
+        <Configuration_Parameter>
+          <Name>Up_Button_Threshold</Name>
+          <Identifier>aca7e17b-a3ed-4c0b-8533-373a7320ffd0</Identifier>
+          <Description />
+          <Referenced_Type_Id>cee64fb2-4c18-4727-aeba-94f2cb1de1cf</Referenced_Type_Id>
+        </Configuration_Parameter>
+      </Configurations>
+      <Operations>
+        <OS_Operation>
+          <Name>Cyclic</Name>
+          <Identifier>ce3dd1bf-4392-401f-b894-036f3f1acaf6</Identifier>
+          <Description />
+        </OS_Operation>
+      </Operations>
+      <Provider_Ports>
+        <Provider_Port>
+          <Name>Select_Button_Pressed</Name>
+          <Identifier>88675051-4cf8-43a8-bfde-31e9ceaa421d</Identifier>
+          <Description />
+          <Referenced_Interface_Id>36530ec3-3e15-4e02-a253-2e472d582bd7</Referenced_Interface_Id>
+        </Provider_Port>
+        <Provider_Port>
+          <Name>Up_Button_Pressed</Name>
+          <Identifier>10244efb-9ded-4a4e-a92e-14e29408bf7d</Identifier>
+          <Description />
+          <Referenced_Interface_Id>36530ec3-3e15-4e02-a253-2e472d582bd7</Referenced_Interface_Id>
+        </Provider_Port>
+        <Provider_Port>
+          <Name>Down_Button_Pressed</Name>
+          <Identifier>6453339d-806f-4cbf-9bf2-76ab803793c8</Identifier>
+          <Description />
+          <Referenced_Interface_Id>36530ec3-3e15-4e02-a253-2e472d582bd7</Referenced_Interface_Id>
+        </Provider_Port>
+        <Provider_Port>
+          <Name>Left_Button_Pressed</Name>
+          <Identifier>718f6e98-1dc7-4c23-9f63-fb6d542e918a</Identifier>
+          <Description />
+          <Referenced_Interface_Id>36530ec3-3e15-4e02-a253-2e472d582bd7</Referenced_Interface_Id>
+        </Provider_Port>
+        <Provider_Port>
+          <Name>Right_Button_Pressed</Name>
+          <Identifier>f8e54719-c714-4766-9841-c192df78abe2</Identifier>
+          <Description />
+          <Referenced_Interface_Id>36530ec3-3e15-4e02-a253-2e472d582bd7</Referenced_Interface_Id>
+        </Provider_Port>
+        <Provider_Port>
+          <Name>Any_Button_Pressed</Name>
+          <Identifier>e3a6d197-3867-46b5-a97a-81c5afdbdfeb</Identifier>
+          <Description />
+          <Referenced_Interface_Id>efb5464a-77f4-4c88-a9ab-e15d6ca354d7</Referenced_Interface_Id>
+        </Provider_Port>
+      </Provider_Ports>
+      <Requirer_Ports>
+        <Requirer_Port>
+          <Name>Analog_Pin</Name>
+          <Identifier>5f6ddb54-6ace-4641-8510-dba5e634f5f4</Identifier>
+          <Description />
+          <Referenced_Interface_Id>e189a1cf-5f0f-453f-8f13-6e83bd913b04</Referenced_Interface_Id>
+        </Requirer_Port>
+      </Requirer_Ports>
+    </Component_Type>
+  </Component_Types>
+  <Compositions />
+</Top_Level_Package>
