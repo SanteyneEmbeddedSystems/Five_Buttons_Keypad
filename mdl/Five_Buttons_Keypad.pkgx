@@ -52,7 +52,7 @@
         <Event_Parameter>
           <Name>Pressed_Button</Name>
           <Identifier>4569b43e-1873-4176-9846-72c018e4a3f4</Identifier>
-          <Description />
+          <Description>Identity of the button that has been pressed.</Description>
           <Referenced_Type_Id>98940016-68c4-4341-b32f-2c97ded95126</Referenced_Type_Id>
         </Event_Parameter>
       </Parameters>
@@ -71,31 +71,31 @@ It can be used for the LCD Keypad Shield for Arduino (DFR0009).</Description>
         <Configuration_Parameter>
           <Name>No_Button_Threshold</Name>
           <Identifier>bcf027c8-1977-47ac-aaa5-cce3530d5dc6</Identifier>
-          <Description />
+          <Description>Voltage of the analog pin associated with the keypad when no key is pressed (approximately 5 V).</Description>
           <Referenced_Type_Id>cee64fb2-4c18-4727-aeba-94f2cb1de1cf</Referenced_Type_Id>
         </Configuration_Parameter>
         <Configuration_Parameter>
           <Name>Select_Button_Threshold</Name>
           <Identifier>76ba99ff-de3b-4ce9-836c-150df7c1c945</Identifier>
-          <Description />
+          <Description>Minimum voltage of the analog pin associated with the keypad when "Select" key is pressed (depends on the voltage divider).</Description>
           <Referenced_Type_Id>cee64fb2-4c18-4727-aeba-94f2cb1de1cf</Referenced_Type_Id>
         </Configuration_Parameter>
         <Configuration_Parameter>
           <Name>Left_Button_Threshold</Name>
           <Identifier>026e7819-e85f-4546-8c0b-cc06eaf1fbd5</Identifier>
-          <Description />
+          <Description>Minimum voltage of the analog pin associated with the keypad when "Left" key is pressed (depends on the voltage divider).</Description>
           <Referenced_Type_Id>cee64fb2-4c18-4727-aeba-94f2cb1de1cf</Referenced_Type_Id>
         </Configuration_Parameter>
         <Configuration_Parameter>
-          <Name>Downt_Button_Threshold</Name>
+          <Name>Down_Button_Threshold</Name>
           <Identifier>3bf3f57d-0f27-46db-b8a2-d18f780c8d16</Identifier>
-          <Description />
+          <Description>Minimum voltage of the analog pin associated with the keypad when "Down" key is pressed (depends on the voltage divider).</Description>
           <Referenced_Type_Id>cee64fb2-4c18-4727-aeba-94f2cb1de1cf</Referenced_Type_Id>
         </Configuration_Parameter>
         <Configuration_Parameter>
           <Name>Up_Button_Threshold</Name>
           <Identifier>aca7e17b-a3ed-4c0b-8533-373a7320ffd0</Identifier>
-          <Description />
+          <Description>Minimum voltage of the analog pin associated with the keypad when "Up" key is pressed (depends on the voltage divider).</Description>
           <Referenced_Type_Id>cee64fb2-4c18-4727-aeba-94f2cb1de1cf</Referenced_Type_Id>
         </Configuration_Parameter>
       </Configurations>
@@ -103,7 +103,7 @@ It can be used for the LCD Keypad Shield for Arduino (DFR0009).</Description>
         <OS_Operation>
           <Name>Cyclic</Name>
           <Identifier>ce3dd1bf-4392-401f-b894-036f3f1acaf6</Identifier>
-          <Description />
+          <Description>Operation to be called cyclically (between 5 ms and 10 ms) to measure the voltage of the analog pin associated with the keypad and broadcast, if applicable, the appropriate event.</Description>
         </OS_Operation>
       </Operations>
       <Provider_Ports>

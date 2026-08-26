@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?><svg  Version="1.1"  xmlns="http://www.w3.org/2000/svg"  xmlns:xlink="http://www.w3.org/1999/xlink"  xmlns:svg="http://www.w3.org/2000/svg"  width="728px" height="520px">  <style>text{font-size:12px;font-family:Consolas;fill:gray;text-anchor:start;}</style>  <style>svg { background-Color: black; color: white;}</style>
+  <defs>
+  <g id="35865e57-e35c-48d4-a100-72230e456b6b">
+  <rect x="0px" y="0px" width="94px" height="20px"
+    style="fill:rgb(0,162,232);fill-opacity:0.5;stroke:rgb(0,162,232);stroke-width:1px"/>
+  <text style="font-size:12px;" x="10px" y="13px">Basic_Types</text>
+  <rect x="0px" y="20px" width="334px" height="60px"
+    style="fill:rgb(0,162,232);fill-opacity:0.2;stroke:rgb(0,162,232);stroke-width:1px"/>
+  <text style="font-size:12px;" x="10px" y="33px">This package provides pre-defined basic data</text>
+  <text style="font-size:12px;" x="10px" y="48px">types which represent the types that any</text>
+  <text style="font-size:12px;" x="10px" y="63px">micro-controller could natively handle.</text>
+  </g>
+  </defs>
+  <use xlink:href="#35865e57-e35c-48d4-a100-72230e456b6b" transform="translate(20,20)" />
+  <defs>
+  <g id="6415fff6-65f5-4436-a420-75868e5b7d83">
+  <rect x="0px" y="0px" width="106px" height="20px"
+    style="fill:rgb(0,162,232);fill-opacity:0.5;stroke:rgb(0,162,232);stroke-width:1px"/>
+  <text style="font-size:12px;" x="10px" y="13px">Button_Events</text>
+  <rect x="0px" y="20px" width="334px" height="60px"
+    style="fill:rgb(0,162,232);fill-opacity:0.2;stroke:rgb(0,162,232);stroke-width:1px"/>
+  <text style="font-size:12px;" x="10px" y="33px">Gathers interfaces allowing to manage button</text>
+  <text style="font-size:12px;" x="10px" y="48px">events.</text>
+  </g>
+  </defs>
+  <use xlink:href="#6415fff6-65f5-4436-a420-75868e5b7d83" transform="translate(374,20)" />
+  <defs>
+  <g id="6e26c190-3b37-4812-8adb-7e48c6248d4d">
+  <rect x="0px" y="0px" width="165px" height="20px"
+    style="fill:rgb(0,162,232);fill-opacity:0.5;stroke:rgb(0,162,232);stroke-width:1px"/>
+  <text style="font-size:12px;" x="10px" y="13px">Hardware_IO_Interfaces</text>
+  <rect x="0px" y="20px" width="334px" height="60px"
+    style="fill:rgb(0,162,232);fill-opacity:0.2;stroke:rgb(0,162,232);stroke-width:1px"/>
+  <text style="font-size:12px;" x="10px" y="33px">Gathers software elements allowing to manage</text>
+  <text style="font-size:12px;" x="10px" y="48px">input and output pin of an hardware device.</text>
+  </g>
+  </defs>
+  <use xlink:href="#6e26c190-3b37-4812-8adb-7e48c6248d4d" transform="translate(20,220)" />
+  <defs>
+  <g id="23fc646d-5e97-47a6-b29a-1e6b8fe1fddf">
+  <rect x="0px" y="0px" width="146px" height="20px"
+    style="fill:rgb(0,162,232);fill-opacity:0.5;stroke:rgb(0,162,232);stroke-width:1px"/>
+  <text style="font-size:12px;" x="10px" y="13px">Five_Buttons_Keypad</text>
+  <rect x="0px" y="20px" width="334px" height="60px"
+    style="fill:rgb(0,162,232);fill-opacity:0.2;stroke:rgb(0,162,232);stroke-width:1px"/>
+  <text style="font-size:12px;" x="10px" y="33px">Gathers software elements allowing to manage a</text>
+  <text style="font-size:12px;" x="10px" y="48px">five buttons keypad shield.</text>
+  </g>
+  </defs>
+  <use xlink:href="#23fc646d-5e97-47a6-b29a-1e6b8fe1fddf" transform="translate(20,420)" />
+  <marker id="open_arrow" style="overflow:visible" orient="auto">
+  <line style="stroke:gray" stroke-dasharray="1,0" x1="0px" y1="0px" x2="-10px" y2="-5px"/>
+  <line style="stroke:gray" stroke-dasharray="1,0" x1="0px" y1="0px" x2="-10px" y2="5px"/>
+  </marker>
+  <line x1="187px" y1="420px" x2="541px" y2="100px"
+    style="stroke:gray;stroke-width:1px;stroke-dasharray:4,4;marker-end:url(#open_arrow);"/>
+  <line x1="187px" y1="420px" x2="187px" y2="300px"
+    style="stroke:gray;stroke-width:1px;stroke-dasharray:4,4;marker-end:url(#open_arrow);"/>
+  <line x1="187px" y1="220px" x2="187px" y2="100px"
+    style="stroke:gray;stroke-width:1px;stroke-dasharray:4,4;marker-end:url(#open_arrow);"/>
+
+</svg>
