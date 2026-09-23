@@ -1,5 +1,5 @@
-#ifndef FIVE_BUTTONS_KEYPAD_SENSOR_H
-#define FIVE_BUTTONS_KEYPAD_SENSOR_H
+#ifndef NAVIGATION_KEYPAD_SENSOR_H
+#define NAVIGATION_KEYPAD_SENSOR_H
 
 
 /*============================================================================*/
@@ -41,13 +41,13 @@ typedef struct {
     T_Voltage_5 Down_Button_Threshold;
     T_Voltage_5 Up_Button_Threshold;
     
-} Five_Buttons_Keypad_Sensor;
+} Navigation_Keypad_Sensor;
 
 
 /*============================================================================*/
 /* Component_Operations */
 /*============================================================================*/
-void Five_Buttons_Keypad__Cyclic( const Five_Buttons_Keypad_Sensor* Me );
+void Navigation_Keypad__Cyclic( const Navigation_Keypad_Sensor* Me );
 
 
 #endif

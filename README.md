@@ -1,25 +1,25 @@
-# Five_Buttons_Keypad
+# Navigation_Keypad
 
 This repository defines a package gathering software elements allowing to manage
-a five buttons keypad shield.
+a navigation keypad shield (five buttons).
 
 ## Content
 
-The Five_Buttons_Keypad package gathers :
+The Navigation_Keypad package gathers :
 * Data_Types :
   * E_Button_Id
 * Events :
   * Any_Button_Pressed
 * Component_Types :
-  * Five_Buttons_Keypad_Sensor
+  * Navigation_Keypad_Sensor
   
 ## Overview
 
-![Five_Buttons_Keypad_Sensor overview](doc/Five_Buttons_Keypad_Sensor.svg)
+![Navigation_Keypad_Sensor overview](doc/Navigation_Keypad_Sensor.svg)
 
 ## Dependencies
 
-![Five_Buttons_Keypad dependencies](doc/dependencies.svg)
+![Navigation_Keypad dependencies](doc/dependencies.svg)
 
 * Hardware_IO_Interfaces : https://github.com/SanteyneEmbeddedSystems/Hardware_IO_Interfaces/releases/tag/v2.0.0
 * Button_Events : https://github.com/SanteyneEmbeddedSystems/Button_Events/releases/tag/v1.0.0

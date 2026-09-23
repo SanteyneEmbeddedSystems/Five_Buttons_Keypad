@@ -2,7 +2,7 @@
 #define E_BUTTON_ID_H
 
 /* Enumerated_Data_Type */
-/* Allows to model a data representing the identity of a button of a 5 buttons
+/* Allows to model a data representing the identity of a button of a navigation
 keypad. */
 typedef enum {
     NO_BUTTON,

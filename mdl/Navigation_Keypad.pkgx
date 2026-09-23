@@ -1,14 +1,14 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Top_Level_Package xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
-  <Name>Five_Buttons_Keypad</Name>
+  <Name>Navigation_Keypad</Name>
   <Identifier>23fc646d-5e97-47a6-b29a-1e6b8fe1fddf</Identifier>
-  <Description>Gathers software elements allowing to manage a five buttons keypad shield.</Description>
+  <Description>Gathers software elements allowing to manage a navigation keypad shield.</Description>
   <Packages />
   <Types>
     <Enumerated_Type>
       <Name>E_Button_Id</Name>
       <Identifier>98940016-68c4-4341-b32f-2c97ded95126</Identifier>
-      <Description>Allows to model a data representing the identity of a button of a 5 buttons keypad.</Description>
+      <Description>Allows to model a data representing the identity of a button of a navigation keypad.</Description>
       <Enumerals>
         <Enumeral>
           <Name>NO_BUTTON</Name>
@@ -47,7 +47,7 @@
     <Event_Interface>
       <Name>Any_Button_Pressed</Name>
       <Identifier>efb5464a-77f4-4c88-a9ab-e15d6ca354d7</Identifier>
-      <Description>This event is sent when any switch of a five buttons keypad is pressed.</Description>
+      <Description>This event is sent when any button of a navigation keypad is pressed.</Description>
       <Parameters>
         <Event_Parameter>
           <Name>Pressed_Button</Name>
@@ -60,9 +60,9 @@
   </Interfaces>
   <Component_Types>
     <Component_Type>
-      <Name>Five_Buttons_Keypad_Sensor</Name>
+      <Name>Navigation_Keypad_Sensor</Name>
       <Identifier>94abb76c-c34d-417c-921d-da035f4253a3</Identifier>
-      <Description>The role of the Five_Buttons_Keypad_Sensor Component_Type is to transform the analogical signal of a keypad shield (with 5 buttons) into events representing the key pressing occurrences.
+      <Description>The role of the Nagivation_Keypad_Sensor Component_Type is to transform the analogical signal of a navigation keypad shield (with 5 buttons) into events representing the key pressing occurrences.
 Any button has to be released before an new x_Button_Pressed event can be sent.
 The event Any_Button_Pressed is sent after any other x_Button_Pressed.
 The Cyclic() operation shall be called at a period from 5 ms to 10 ms for an correct behavior.

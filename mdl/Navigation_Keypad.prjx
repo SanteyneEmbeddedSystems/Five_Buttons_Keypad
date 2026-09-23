@@ -1,12 +1,12 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Software_Project xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
-  <Name>Five_Buttons_Keypad</Name>
+  <Name>Navigation_Keypad</Name>
   <Identifier>7766a9e7-5953-410e-95b4-782e2cfd9e82</Identifier>
   <Description>A good description is always useful.</Description>
   <Packages_References>
     <Package_Reference>
-      <Last_Known_Name>Five_Buttons_Keypad</Last_Known_Name>
-      <Relative_Path>Five_Buttons_Keypad.pkgx</Relative_Path>
+      <Last_Known_Name>Navigation_Keypad</Last_Known_Name>
+      <Relative_Path>Navigation_Keypad.pkgx</Relative_Path>
       <Is_Writable>true</Is_Writable>
     </Package_Reference>
     <Package_Reference>
