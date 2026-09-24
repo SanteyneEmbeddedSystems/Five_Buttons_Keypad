@@ -10,7 +10,7 @@
 
 
 /* Required interfaces */
-#include "Analogic_Input_5.h"
+#include "Analog_Input_5.h"
 
 
 /* Sent events */
@@ -24,7 +24,7 @@
 typedef struct {
 
     /* Required interfaces */
-    const Analogic_Input_5* Analog_Pin;
+    const Analog_Input_5* Analog_Pin;
 
     /* Sent events */
     Button_Pressed Select_Button_Pressed;
@@ -35,11 +35,11 @@ typedef struct {
     Any_Button_Pressed Any_Button_Pressed;
 
     /* Configuration_Parameters */
-    T_Voltage_5 No_Button_Threshold;
-    T_Voltage_5 Select_Button_Threshold;
-    T_Voltage_5 Left_Button_Threshold;
-    T_Voltage_5 Down_Button_Threshold;
-    T_Voltage_5 Up_Button_Threshold;
+    const T_Pin_Voltage_5 No_Button_Threshold;
+    const T_Pin_Voltage_5 Select_Button_Threshold;
+    const T_Pin_Voltage_5 Left_Button_Threshold;
+    const T_Pin_Voltage_5 Down_Button_Threshold;
+    const T_Pin_Voltage_5 Up_Button_Threshold;
     
 } Navigation_Keypad_Sensor;
 

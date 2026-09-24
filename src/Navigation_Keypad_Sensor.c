@@ -12,7 +12,7 @@ typedef enum { KEYPAD_PRESSED, KEYPAD_RELEASED } E_Keypad_State;
 /*============================================================================*/
 void Navigation_Keypad__Cyclic( const Navigation_Keypad_Sensor* Me )
 {
-    T_Voltage_5 pin_voltage = 0;
+    T_Pin_Voltage_5 pin_voltage = 0;
     static E_Keypad_State keypad_state = KEYPAD_RELEASED;
     static E_Button_Id last_button_pressed = NO_BUTTON;
     E_Button_Id current_button_pressed = NO_BUTTON;
