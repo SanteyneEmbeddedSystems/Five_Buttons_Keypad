@@ -21,7 +21,15 @@
 /*============================================================================*/
 /* Component_Type */
 /*============================================================================*/
+typedef enum { KEYPAD_PRESSED, KEYPAD_RELEASED } E_Keypad_State;
 typedef struct {
+    E_Keypad_State Keypad_State;
+    E_Button_Id Last_Button_Pressed;
+} Navigation_Keypad_Sensor_Var;
+
+typedef struct {
+    
+    Navigation_Keypad_Sensor_Var* Var_Attr;
 
     /* Required interfaces */
     const Analog_Input_5* Analog_Pin;

@@ -7,7 +7,14 @@
 /*============================================================================*/
 /* Component_Prototype */
 /*============================================================================*/
+Navigation_Keypad_Sensor_Var My_Keypad_Var ={
+    .Keypad_State = KEYPAD_RELEASED,
+    .Last_Button_Pressed = NO_BUTTON
+};
+
 const Navigation_Keypad_Sensor My_Keypad = {
+    
+    .Var_Attr = &My_Keypad_Var,
     
     /* Required interfaces */
     .Analog_Pin = &Keypad_Pin__Analog_Pin,

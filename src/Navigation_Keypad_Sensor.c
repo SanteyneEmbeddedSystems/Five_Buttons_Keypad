@@ -2,19 +2,11 @@
 
 
 /*============================================================================*/
-/* Types, Macros */
-/*============================================================================*/
-typedef enum { KEYPAD_PRESSED, KEYPAD_RELEASED } E_Keypad_State;
-
-
-/*============================================================================*/
 /* Component_Operations */
 /*============================================================================*/
 void Navigation_Keypad__Cyclic( const Navigation_Keypad_Sensor* Me )
 {
     T_Pin_Voltage_5 pin_voltage = 0;
-    static E_Keypad_State keypad_state = KEYPAD_RELEASED;
-    static E_Button_Id last_button_pressed = NO_BUTTON;
     E_Button_Id current_button_pressed = NO_BUTTON;
     
 
@@ -50,11 +42,11 @@ void Navigation_Keypad__Cyclic( const Navigation_Keypad_Sensor* Me )
         current_button_pressed = RIGHT_BUTTON;
     }
 
-    if( keypad_state == KEYPAD_RELEASED )
+    if( Me->Var_Attr->Keypad_State == KEYPAD_RELEASED )
     {
         if( current_button_pressed != NO_BUTTON )
         {
-            if( last_button_pressed == current_button_pressed )
+            if( Me->Var_Attr->Last_Button_Pressed == current_button_pressed )
             {
                 switch( current_button_pressed )
                 {
@@ -78,7 +70,7 @@ void Navigation_Keypad__Cyclic( const Navigation_Keypad_Sensor* Me )
                 }
                 Me->Any_Button_Pressed( current_button_pressed );
   
-                keypad_state = KEYPAD_PRESSED;
+                Me->Var_Attr->Keypad_State = KEYPAD_PRESSED;
             }
         }
         else
@@ -87,12 +79,12 @@ void Navigation_Keypad__Cyclic( const Navigation_Keypad_Sensor* Me )
         }
     }
     else
-    { /* keypad_state = PRESSED */
-        if(    last_button_pressed == NO_BUTTON 
+    { /* Keypad_State = PRESSED */
+        if(    Me->Var_Attr->Last_Button_Pressed == NO_BUTTON 
             && current_button_pressed == NO_BUTTON )
         {
-            keypad_state = KEYPAD_RELEASED;
+            Me->Var_Attr->Keypad_State = KEYPAD_RELEASED;
         }
     }
-    last_button_pressed = current_button_pressed;
+    Me->Var_Attr->Last_Button_Pressed = current_button_pressed;
 }
